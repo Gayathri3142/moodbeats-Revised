@@ -1,0 +1,108 @@
+:root {
+  --bg1: #0b0f1a;
+  --bg2: #140b26;
+  --card: rgba(255,255,255,0.05);
+  --border: rgba(255,255,255,0.12);
+  --pink: #ff5acd;
+  --purple: #9f6bff;
+  --text: #eaeaf0;
+  --muted: #9aa0b4;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at left, #2a0d3a, var(--bg1), var(--bg2));
+  color: var(--text);
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 60px 20px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 42px;
+  background: linear-gradient(90deg, var(--purple), var(--pink));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+  text-align: center;
+  color: var(--muted);
+  margin-bottom: 40px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 30px;
+  margin-bottom: 25px;
+  backdrop-filter: blur(10px);
+}
+
+.upload-box {
+  border: 2px dashed var(--border);
+  text-align: center;
+  cursor: pointer;
+}
+
+.upload-box:hover {
+  border-color: var(--pink);
+}
+
+.upload-box input {
+  display: none;
+}
+
+.analyzing {
+  display: none;
+  text-align: center;
+  color: var(--pink);
+}
+
+.mood-pill {
+  display: none;
+  margin: auto;
+  padding: 12px 32px;
+  border-radius: 50px;
+  background: linear-gradient(90deg, #ff4d6d, #ff85a2);
+  font-weight: bold;
+  width: fit-content;
+}
+
+.song {
+  padding: 14px 18px;
+  margin-bottom: 10px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.04);
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.song:hover {
+  background: rgba(255,255,255,0.08);
+}
+
+.song.active {
+  background: linear-gradient(90deg, rgba(255,90,205,0.25), rgba(159,107,255,0.25));
+  border: 1px solid rgba(255,255,255,0.2);
+}
+
+.stop-btn {
+  padding: 10px 22px;
+  border: none;
+  border-radius: 20px;
+  background: var(--pink);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}

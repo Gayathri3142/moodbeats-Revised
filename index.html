@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MoodBeats</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+
+    <h1>🎧 MoodBeats</h1>
+    <p class="subtitle">
+      Upload a song and discover music that matches your mood
+    </p>
+
+    <!-- Upload Section -->
+    <div class="card upload-box" onclick="fileInput.click()">
+      <input type="file" id="fileInput" accept="audio/*" onchange="analyzeMood()">
+      <p>⬆ Click to upload a song</p>
+      <small>MP3, WAV supported</small>
+    </div>
+
+    <!-- Analyzing -->
+    <div class="card analyzing" id="analyzing">
+      ✨ Analyzing your music's mood...
+    </div>
+
+    <!-- Detected Mood -->
+    <div class="card">
+      <div class="mood-pill" id="mood">⚡ Energetic</div>
+    </div>
+
+    <div class="card songs" id="songs">
+        <h3 id="songTitle">🎵 Recommended Songs</h3>
+      
+        <div id="songList"></div>
+      
+        <!-- Audio Player -->
+        <audio id="player" controls style="width:100%; margin-top:20px;"></audio>
+      </div>
+      
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
